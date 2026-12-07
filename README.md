@@ -64,3 +64,7 @@ Business value
 Page 1: Sales Overview
 Page 2: Returns and Revenue Analysis
 
+screenshots
+page1:https://github.com/abhirami-7ie/Online-retail-store-analysis/blob/main/online_retail_store.png
+page2:
+
