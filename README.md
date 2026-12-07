@@ -61,11 +61,12 @@ Business value
 * Data quality: Entries such as "given away", "missing" and "thrown away" appear among the top returns, suggesting that stock adjustments are mixed in with customer returns
 
 🖼️ Dashboard Preview
+
 Page 1: Sales Overview
+
 Page 2: Returns and Revenue Analysis
 
 screenshots
-
 
 page1: https://github.com/abhirami-7ie/Online-retail-store-analysis/blob/main/online_retail_store.png
 
